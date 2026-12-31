@@ -15,10 +15,13 @@ export function vistaInicio() {
       <div class="portada portada--inicio">
         <img src="assets/aula.jpg" alt="">
       </div>
-      <img class="inicio__logo" src="assets/logo.svg" alt="Logo UVQ" width="160" height="160">
-      <h1 class="inicio__titulo">Portal <strong>UVQ</strong></h1>
+      <img class="logo inicio__logo" src="assets/logo.png" alt="Logo UVQ" width="160" height="160">
+      <h1 class="inicio__titulo">Portal <strong>UMG</strong></h1>
       <p class="inicio__universidad">${estudiante.universidad}</p>
-      <a class="inicio__entrar" href="#/home">Entrar a la demo</a>
+      <a class="inicio__entrar" href="#/home">
+        Entrar
+        <img src="assets/google.svg" alt="" width="20" height="20">
+      </a>
     </section>`;
 }
 
@@ -40,6 +43,7 @@ export function vistaHome() {
       <div class="portada">
         <img src="assets/aula.jpg" alt="">
       </div>
+      ${marca}
       <span class="avatar" aria-hidden="true">${estudiante.nombre[0]}</span>
       <a class="accion accion--salir" href="#/" aria-label="Salir" title="Salir">
         <img src="assets/salir.svg" alt="" width="24" height="24">
@@ -59,9 +63,16 @@ export function vistaHome() {
 
 const nombresCiclo = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto'];
 
+const marca = `
+  <p class="marca">
+    <img class="logo" src="assets/logo.png" alt="" width="48" height="48">
+    Portal UMG
+  </p>`;
+
 function encabezado(titulo, variante) {
   return `
     <header class="encabezado encabezado--${variante}">
+      ${marca}
       <a class="encabezado__regresar" href="#/home" aria-label="Regresar a Home">
         <img src="assets/regresar.svg" alt="" width="28" height="28">
       </a>

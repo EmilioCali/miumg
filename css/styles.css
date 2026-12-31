@@ -23,11 +23,6 @@
   box-sizing: border-box;
 }
 
-/* Evita que el aviso fijo tape el elemento enfocado */
-html {
-  scroll-padding-bottom: 64px;
-}
-
 body {
   margin: 0;
   background: var(--fondo-exterior);
@@ -69,17 +64,6 @@ p {
   outline-offset: 2px;
 }
 
-/* Siempre visible, también en pantallas largas */
-.aviso {
-  position: sticky;
-  bottom: 0;
-  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-  background: var(--azul-oscuro);
-  color: var(--blanco);
-  font-size: 0.8125rem;
-  text-align: center;
-}
-
 /* Encabezado curvo con ilustración */
 .portada {
   height: 190px;
@@ -114,6 +98,7 @@ p {
 }
 
 .inicio__logo {
+  border-width: 5px;
   position: relative;
   margin-top: -48px;
 }
@@ -133,6 +118,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 12px;
   width: min(240px, 80%);
   min-height: 48px;
   margin-top: auto;
@@ -167,6 +153,33 @@ p {
   background: var(--verde);
   color: var(--blanco);
   font-size: 1.5rem;
+}
+
+/* Foto recortada en círculo; view-box descarta el marco de la imagen */
+.logo {
+  border: 2px solid var(--blanco);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+  object-view-box: inset(5% 8% 6% 8%);
+}
+
+/* Sobre la foto de Home el texto necesita fondo */
+.home .marca {
+  padding-right: 12px;
+  border-radius: 26px;
+  background: var(--blanco);
+}
+
+.marca {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--texto);
+  font-weight: 600;
 }
 
 /* Botones flotantes sobre el borde de la foto */
@@ -250,7 +263,7 @@ p {
 
 .mensaje {
   position: sticky;
-  bottom: 56px;
+  bottom: 16px;
   width: fit-content;
   margin: 16px auto 0;
   padding: 10px 16px;

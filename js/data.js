@@ -7,7 +7,7 @@ export const estudiante = {
   nombre: 'NERY RODRIGO',
   carne: '0000-26-12345',
   carrera: 'LICENCIATURA EN PSICOLOGÍA INDUSTRIAL/ORGANIZACIONAL, SÁBADO MATUTINA',
-  universidad: 'Universidad Valle del Quetzal',
+  universidad: 'Universidad Mariano Gálvez',
 };
 
 export const cursos = [

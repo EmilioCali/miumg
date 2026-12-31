@@ -18,7 +18,7 @@ export function iniciarRouter(contenedor) {
     }
 
     contenedor.innerHTML = ruta.render();
-    document.title = `${ruta.titulo} | Portal UVQ`;
+    document.title = `${ruta.titulo} | Portal UMG`;
     window.scrollTo(0, 0);
     if (enfocar) contenedor.focus({ preventScroll: true });
   }
