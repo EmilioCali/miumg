@@ -38,7 +38,7 @@ export function vistaHome() {
   return `
     <section class="home">
       <div class="portada">
-        <img src="assets/aula.svg" alt="">
+        <img src="assets/aula.jpg" alt="">
       </div>
       <span class="avatar" aria-hidden="true">${estudiante.nombre[0]}</span>
       <div class="datos">
@@ -80,6 +80,21 @@ function filaCurso({ codigo, nombre, creditos, requisitos }) {
     </tr>`;
 }
 
+function tablaCursos(filas) {
+  return `
+    <table class="pensum">
+      <thead>
+        <tr>
+          <th scope="col">Código</th>
+          <th scope="col">Curso</th>
+          <th scope="col"><abbr title="Créditos">CTS</abbr></th>
+          <th scope="col">Requisitos</th>
+        </tr>
+      </thead>
+      <tbody>${filas}</tbody>
+    </table>`;
+}
+
 function ciclo(nombre, indice) {
   const numero = indice + 1;
   const filas = cursos.filter((curso) => curso.ciclo === numero).map(filaCurso).join('');
@@ -91,17 +106,7 @@ function ciclo(nombre, indice) {
       </button>
     </h2>
     <div class="ciclo__panel" id="panel-${numero}" role="region" aria-labelledby="ciclo-${numero}" hidden>
-      <table class="pensum">
-        <thead>
-          <tr>
-            <th scope="col">Código</th>
-            <th scope="col">Curso</th>
-            <th scope="col"><abbr title="Créditos">CTS</abbr></th>
-            <th scope="col">Requisitos</th>
-          </tr>
-        </thead>
-        <tbody>${filas}</tbody>
-      </table>
+      ${filas ? tablaCursos(filas) : '<p class="ciclo__vacio">No hay cursos registrados</p>'}
     </div>`;
 }
 

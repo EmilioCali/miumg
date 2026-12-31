@@ -338,6 +338,13 @@ p {
   transform: translateY(2px) rotate(225deg);
 }
 
+.ciclo__vacio {
+  padding: 16px 12px;
+  border-bottom: 1px solid var(--linea);
+  color: var(--texto-suave);
+  font-size: 0.875rem;
+}
+
 .pensum {
   width: 100%;
   border-collapse: collapse;

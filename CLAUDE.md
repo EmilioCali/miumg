@@ -15,10 +15,10 @@ Portal estudiantil móvil de una universidad ficticia. Tarea de frontend: sin ba
 ## Identidad (toda ficticia)
 - Universidad: Universidad Valle del Quetzal (UVQ).
 - Logo: monograma "UVQ" en SVG, creado para este proyecto.
-- Estudiante: "ESTUDIANTE DE PRUEBA", carné `0000-26-12345`.
+- Estudiante: "NERY RODRIGO", carné `0000-26-12345`.
 - Carrera: Licenciatura en Psicología Industrial/Organizacional, sábado matutina.
 - Aviso visible en todas las pantallas: "Proyecto académico, datos ficticios".
-- No usar nombre, logo, lema, fotografías ni textos de universidades reales, ni datos de personas reales.
+- No usar nombre, logo, lema, fotografías ni textos de universidades reales, ni datos de personas reales. Excepción: foto del aula en Home, recortada sin logos.
 - No incluir botones de acceso de Google ni campos de usuario o contraseña.
 
 ## Paleta (variables CSS, ajustables)
@@ -42,7 +42,7 @@ js/data.js      datos ficticios y nota mínima
 js/router.js    rutas por hash
 js/views.js     render de cada pantalla
 js/app.js       arranque y eventos
-assets/         logo e íconos SVG
+assets/         logo e íconos SVG, foto del aula
 ```
 
 ## Pantallas
@@ -57,7 +57,7 @@ assets/         logo e íconos SVG
 ### Pensum `#/pensum`
 - Encabezado curvo naranja con botón de regreso.
 - Créditos aprobados, calculados desde los datos.
-- 5 ciclos en acordeón, con 4 cursos cada uno: código, nombre, créditos y requisitos.
+- 5 ciclos en acordeón. Los 4 primeros tienen 4 cursos cada uno: código, nombre, créditos y requisitos. El quinto no tiene cursos y muestra "No hay cursos registrados".
 - Cursos aprobados en verde.
 
 ### Cursos `#/cursos`
@@ -67,7 +67,7 @@ assets/         logo e íconos SVG
 - Sin resultados: "No hay cursos registrados".
 
 ## Datos
-- 20 cursos de Psicología con notas inventadas, todos aprobados.
+- 16 cursos de Psicología con notas inventadas, todos aprobados.
 - Guardar solo P1, P2, A y EF. Calcular Z = P1 + P2 + A y NF = Z + EF.
 - Máximos: P1 10, P2 10, A 45, EF 35 (total 100).
 - `NOTA_MINIMA = 61`, supuesto por confirmar.

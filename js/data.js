@@ -4,7 +4,7 @@
 export const NOTA_MINIMA = 61;
 
 export const estudiante = {
-  nombre: 'ESTUDIANTE DE PRUEBA',
+  nombre: 'NERY RODRIGO',
   carne: '0000-26-12345',
   carrera: 'LICENCIATURA EN PSICOLOGÍA INDUSTRIAL/ORGANIZACIONAL, SÁBADO MATUTINA',
   universidad: 'Universidad Valle del Quetzal',
@@ -30,40 +30,30 @@ export const cursos = [
   { codigo: '113', ciclo: 4, nombre: 'Teorías de la Personalidad', creditos: 4, requisitos: [] },
   { codigo: '114', ciclo: 4, nombre: 'Estadística Aplicada a la Psicología', creditos: 5, requisitos: ['109'] },
   { codigo: '115', ciclo: 4, nombre: 'Psicología Evolutiva del Adulto', creditos: 4, requisitos: ['110'] },
-
-  { codigo: '116', ciclo: 5, nombre: 'Psicometría II', creditos: 5, requisitos: ['112'] },
-  { codigo: '117', ciclo: 5, nombre: 'Psicología Social', creditos: 4, requisitos: ['103'] },
-  { codigo: '118', ciclo: 5, nombre: 'Psicología Organizacional', creditos: 5, requisitos: ['106'] },
-  { codigo: '119', ciclo: 5, nombre: 'Psicopatología', creditos: 4, requisitos: ['111'] },
 ];
 
 // Máximos: p1 10, p2 10, a 45, ef 35. Z y NF se calculan, no se guardan.
 // Un curso repetido tiene un registro por intento.
 export const notas = [
-  { codigo: '100', anio: 2024, semestre: 1, p1: 8, p2: 9, a: 39, ef: 28 },
-  { codigo: '101', anio: 2024, semestre: 1, p1: 9, p2: 9, a: 42, ef: 30 },
-  { codigo: '102', anio: 2024, semestre: 1, p1: 7, p2: 8, a: 35, ef: 24 },
-  { codigo: '103', anio: 2024, semestre: 1, p1: 8, p2: 7, a: 37, ef: 26 },
+  { codigo: '100', anio: 2024, semestre: 2, p1: 8, p2: 9, a: 39, ef: 28 },
+  { codigo: '101', anio: 2024, semestre: 2, p1: 9, p2: 9, a: 42, ef: 30 },
+  { codigo: '102', anio: 2024, semestre: 2, p1: 7, p2: 8, a: 35, ef: 24 },
+  { codigo: '103', anio: 2024, semestre: 2, p1: 8, p2: 7, a: 37, ef: 26 },
 
-  { codigo: '104', anio: 2024, semestre: 2, p1: 9, p2: 8, a: 40, ef: 27 },
-  { codigo: '105', anio: 2024, semestre: 2, p1: 6, p2: 7, a: 34, ef: 22 },
-  { codigo: '106', anio: 2024, semestre: 2, p1: 9, p2: 10, a: 41, ef: 31 },
-  { codigo: '107', anio: 2024, semestre: 2, p1: 8, p2: 8, a: 36, ef: 25 },
+  { codigo: '104', anio: 2025, semestre: 1, p1: 9, p2: 8, a: 40, ef: 27 },
+  { codigo: '105', anio: 2025, semestre: 1, p1: 6, p2: 7, a: 34, ef: 22 },
+  { codigo: '106', anio: 2025, semestre: 1, p1: 9, p2: 10, a: 41, ef: 31 },
+  { codigo: '107', anio: 2025, semestre: 1, p1: 8, p2: 8, a: 36, ef: 25 },
 
-  { codigo: '108', anio: 2025, semestre: 1, p1: 7, p2: 7, a: 36, ef: 23 },
-  { codigo: '109', anio: 2025, semestre: 1, p1: 6, p2: 8, a: 33, ef: 21 },
-  { codigo: '110', anio: 2025, semestre: 1, p1: 8, p2: 9, a: 40, ef: 29 },
-  { codigo: '111', anio: 2025, semestre: 1, p1: 9, p2: 8, a: 38, ef: 27 },
+  { codigo: '108', anio: 2025, semestre: 2, p1: 7, p2: 7, a: 36, ef: 23 },
+  { codigo: '109', anio: 2025, semestre: 2, p1: 6, p2: 8, a: 33, ef: 21 },
+  { codigo: '110', anio: 2025, semestre: 2, p1: 8, p2: 9, a: 40, ef: 29 },
+  { codigo: '111', anio: 2025, semestre: 2, p1: 9, p2: 8, a: 38, ef: 27 },
 
-  { codigo: '112', anio: 2025, semestre: 2, p1: 7, p2: 6, a: 35, ef: 22 },
-  { codigo: '113', anio: 2025, semestre: 2, p1: 9, p2: 9, a: 39, ef: 30 },
-  { codigo: '114', anio: 2025, semestre: 2, p1: 6, p2: 7, a: 32, ef: 20 },
-  { codigo: '115', anio: 2025, semestre: 2, p1: 8, p2: 8, a: 38, ef: 26 },
-
-  { codigo: '116', anio: 2026, semestre: 1, p1: 7, p2: 8, a: 36, ef: 24 },
-  { codigo: '117', anio: 2026, semestre: 1, p1: 9, p2: 9, a: 41, ef: 28 },
-  { codigo: '118', anio: 2026, semestre: 1, p1: 10, p2: 9, a: 42, ef: 32 },
-  { codigo: '119', anio: 2026, semestre: 1, p1: 8, p2: 7, a: 37, ef: 25 },
+  { codigo: '112', anio: 2026, semestre: 1, p1: 7, p2: 6, a: 35, ef: 22 },
+  { codigo: '113', anio: 2026, semestre: 1, p1: 9, p2: 9, a: 39, ef: 30 },
+  { codigo: '114', anio: 2026, semestre: 1, p1: 6, p2: 7, a: 32, ef: 20 },
+  { codigo: '115', anio: 2026, semestre: 1, p1: 8, p2: 8, a: 38, ef: 26 },
 ];
 
 export function calcularNota({ p1, p2, a, ef }) {
