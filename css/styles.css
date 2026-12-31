@@ -1,0 +1,532 @@
+:root {
+  --azul-oscuro: #24487A;
+  --azul-claro: #2478A0;
+  --naranja: #FF8000;
+  --amarillo: #F0B800;
+  --verde: #2E7D32;
+  --rojo: #C62828;
+  --fondo: #FAF7FC;
+
+  --texto: #1F2430;
+  --blanco: #FFFFFF;
+  --texto-suave: #565E6E;
+  --naranja-texto: #A34F00;
+  --linea: #C9CCD6;
+  --fondo-exterior: #DDE3EC;
+  --ancho-max: 430px;
+  --tactil: 44px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Evita que el aviso fijo tape el elemento enfocado */
+html {
+  scroll-padding-bottom: 64px;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo-exterior);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+/* Marco móvil: ocupa todo el teléfono y se centra en pantallas mayores */
+.app {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: var(--ancho-max);
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: var(--fondo);
+}
+
+.vista {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+/* Recibe el foco por código al cambiar de ruta, no con el teclado */
+.vista:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--azul-oscuro);
+  outline-offset: 2px;
+}
+
+/* Siempre visible, también en pantallas largas */
+.aviso {
+  position: sticky;
+  bottom: 0;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  background: var(--azul-oscuro);
+  color: var(--blanco);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+/* Encabezado curvo con ilustración */
+.portada {
+  height: 190px;
+  overflow: hidden;
+  border-radius: 0 0 50% 50% / 0 0 56px 56px;
+}
+
+.portada img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Inicio */
+.inicio {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 48px;
+  background: linear-gradient(var(--azul-oscuro), var(--azul-claro));
+  color: var(--blanco);
+  text-align: center;
+}
+
+.portada--inicio {
+  flex-shrink: 0;
+  width: 100%;
+  height: 220px;
+  border-bottom: 4px solid var(--amarillo);
+}
+
+.inicio__logo {
+  position: relative;
+  margin-top: -48px;
+}
+
+.inicio__titulo {
+  margin-top: 16px;
+  font-size: 2rem;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.inicio__universidad {
+  padding: 4px 16px 32px;
+}
+
+.inicio__entrar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(240px, 80%);
+  min-height: 48px;
+  margin-top: auto;
+  border-radius: 6px;
+  background: var(--blanco);
+  color: var(--azul-oscuro);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.inicio__entrar:focus-visible {
+  outline-color: var(--amarillo);
+}
+
+/* Home */
+.home {
+  position: relative;
+  flex: 1;
+  padding-bottom: 24px;
+}
+
+.avatar {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 2px solid var(--blanco);
+  border-radius: 50%;
+  background: var(--verde);
+  color: var(--blanco);
+  font-size: 1.5rem;
+}
+
+.datos {
+  padding: 16px;
+  color: var(--azul-oscuro);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.datos h1 {
+  font-size: 1.125rem;
+}
+
+.accesos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 8px;
+  margin: 0;
+  padding: 8px 12px;
+  list-style: none;
+}
+
+.acceso {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--texto);
+  font: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.acceso__icono {
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  border: 3px solid var(--color-acceso);
+  border-radius: 50%;
+  background: var(--blanco);
+}
+
+.acceso:active .acceso__icono {
+  transform: scale(0.95);
+}
+
+.mensaje {
+  position: sticky;
+  bottom: 56px;
+  width: fit-content;
+  margin: 16px auto 0;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--texto);
+  color: var(--blanco);
+  font-size: 0.9375rem;
+}
+
+/* Vacío no se ve, pero sigue disponible para lectores de pantalla */
+.mensaje:empty {
+  padding: 0;
+}
+
+/* Encabezado de pantallas internas */
+.encabezado {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  height: 160px;
+  padding-bottom: 28px;
+  border-radius: 0 0 50% 50% / 0 0 56px 56px;
+  color: var(--texto);
+}
+
+.encabezado--pensum {
+  background: var(--naranja);
+}
+
+.encabezado h1 {
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 40px;
+}
+
+.encabezado__icono {
+  width: 40px;
+  height: 40px;
+  background: currentColor;
+}
+
+.encabezado--pensum .encabezado__icono {
+  -webkit-mask: url("../assets/pensum.svg") center / contain no-repeat;
+  mask: url("../assets/pensum.svg") center / contain no-repeat;
+}
+
+.encabezado__regresar {
+  position: absolute;
+  bottom: 26px;
+  left: 36px;
+  display: grid;
+  place-items: center;
+  width: var(--tactil);
+  height: var(--tactil);
+  border-radius: 50%;
+}
+
+.interna {
+  padding: 0 12px 24px;
+}
+
+/* Pensum */
+.creditos {
+  color: var(--texto-suave);
+  text-align: center;
+}
+
+.creditos strong {
+  color: var(--verde);
+}
+
+.acordeon {
+  margin-top: 16px;
+}
+
+.ciclo {
+  margin: 0;
+  border-bottom: 1px solid var(--linea);
+  font-size: 1.0625rem;
+}
+
+.ciclo button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 56px;
+  padding: 0 12px;
+  border: 0;
+  background: none;
+  color: var(--naranja-texto);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ciclo button::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border: solid var(--texto);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-3px) rotate(45deg);
+}
+
+.ciclo button[aria-expanded="true"]::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.pensum {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.pensum th,
+.pensum td {
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--linea);
+  text-align: left;
+  vertical-align: top;
+}
+
+.pensum thead th {
+  color: var(--naranja-texto);
+  font-size: 0.75rem;
+}
+
+.pensum abbr {
+  text-decoration: none;
+}
+
+.pensum th:nth-child(1),
+.pensum td:nth-child(1) {
+  width: 62px;
+}
+
+.pensum th:nth-child(3),
+.pensum td:nth-child(3) {
+  width: 36px;
+  text-align: center;
+}
+
+.pensum th:nth-child(4),
+.pensum td:nth-child(4) {
+  width: 76px;
+}
+
+.pensum td {
+  color: var(--texto-suave);
+}
+
+.pensum tbody th {
+  font-weight: 500;
+}
+
+.curso__estado {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+  color: var(--texto-suave);
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.curso--aprobado th,
+.curso--aprobado .curso__estado {
+  color: var(--verde);
+}
+
+/* Cursos */
+.encabezado--cursos {
+  background: var(--amarillo);
+}
+
+.encabezado--cursos .encabezado__icono {
+  -webkit-mask: url("../assets/cursos.svg") center / contain no-repeat;
+  mask: url("../assets/cursos.svg") center / contain no-repeat;
+}
+
+.filtro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12px;
+}
+
+.filtro label {
+  display: grid;
+  gap: 4px;
+  color: var(--texto-suave);
+  font-size: 0.875rem;
+}
+
+.filtro select,
+.filtro button {
+  min-height: var(--tactil);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.filtro select {
+  min-width: 88px;
+  padding: 0 8px;
+  border: 1px solid var(--azul-claro);
+  border-radius: 6px;
+  background: var(--blanco);
+  color: var(--texto);
+}
+
+.filtro button {
+  padding: 0 24px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--amarillo);
+  color: var(--texto);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.leyenda {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 12px;
+  margin: 16px 0;
+  padding: 0;
+  color: var(--texto-suave);
+  font-size: 0.75rem;
+  list-style: none;
+}
+
+.leyenda strong {
+  color: var(--texto);
+}
+
+.resumen {
+  font-weight: 600;
+  text-align: center;
+}
+
+.tarjeta {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 8px 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+.tarjeta__icono {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: url("../assets/pensum.svg") center / 26px no-repeat var(--azul-oscuro);
+}
+
+.tarjeta h2 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.tarjeta__estado {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.notas {
+  display: grid;
+  grid-column: 2;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin: 0;
+  text-align: center;
+}
+
+.notas dt {
+  color: var(--texto-suave);
+  font-size: 0.8125rem;
+}
+
+.notas dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.tarjeta--aprobado .tarjeta__estado,
+.tarjeta--aprobado .notas div:last-child dd {
+  color: var(--verde);
+}
+
+.tarjeta--reprobado .tarjeta__estado,
+.tarjeta--reprobado .notas div:last-child dd {
+  color: var(--rojo);
+}
