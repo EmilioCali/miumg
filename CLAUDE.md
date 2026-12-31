@@ -15,8 +15,8 @@ Portal estudiantil móvil de una universidad ficticia. Tarea de frontend: sin ba
 ## Identidad (toda ficticia)
 - Universidad: Universidad Valle del Quetzal (UVQ).
 - Logo: monograma "UVQ" en SVG, creado para este proyecto.
-- Estudiante: "Estudiante Demo", carné `0000-00-00000`.
-- Carrera: Ingeniería en Sistemas.
+- Estudiante: "ESTUDIANTE DE PRUEBA", carné `0000-26-12345`.
+- Carrera: Licenciatura en Psicología Industrial/Organizacional, sábado matutina.
 - Aviso visible en todas las pantallas: "Proyecto académico, datos ficticios".
 - No usar nombre, logo, lema, fotografías ni textos de universidades reales, ni datos de personas reales.
 - No incluir botones de acceso de Google ni campos de usuario o contraseña.
@@ -67,7 +67,7 @@ assets/         logo e íconos SVG
 - Sin resultados: "No hay cursos registrados".
 
 ## Datos
-- Inventar cursos y notas de Ingeniería en Sistemas, con aprobados y reprobados.
+- 20 cursos de Psicología con notas inventadas, todos aprobados.
 - Guardar solo P1, P2, A y EF. Calcular Z = P1 + P2 + A y NF = Z + EF.
 - Máximos: P1 10, P2 10, A 45, EF 35 (total 100).
 - `NOTA_MINIMA = 61`, supuesto por confirmar.
