@@ -35,25 +35,25 @@ export const cursos = [
 // Máximos: p1 10, p2 10, a 45, ef 35. Z y NF se calculan, no se guardan.
 // Un curso repetido tiene un registro por intento.
 export const notas = [
-  { codigo: '100', anio: 2024, semestre: 2, p1: 8, p2: 9, a: 39, ef: 28 },
-  { codigo: '101', anio: 2024, semestre: 2, p1: 9, p2: 9, a: 42, ef: 30 },
-  { codigo: '102', anio: 2024, semestre: 2, p1: 7, p2: 8, a: 35, ef: 24 },
-  { codigo: '103', anio: 2024, semestre: 2, p1: 8, p2: 7, a: 37, ef: 26 },
+  { codigo: '100', anio: 2025, semestre: 1, p1: 7, p2: 7, a: 35, ef: 23 },
+  { codigo: '101', anio: 2025, semestre: 1, p1: 8, p2: 7, a: 36, ef: 25 },
+  { codigo: '102', anio: 2025, semestre: 1, p1: 6, p2: 7, a: 34, ef: 22 },
+  { codigo: '103', anio: 2025, semestre: 1, p1: 7, p2: 8, a: 35, ef: 26 },
 
-  { codigo: '104', anio: 2025, semestre: 1, p1: 9, p2: 8, a: 40, ef: 27 },
-  { codigo: '105', anio: 2025, semestre: 1, p1: 6, p2: 7, a: 34, ef: 22 },
-  { codigo: '106', anio: 2025, semestre: 1, p1: 9, p2: 10, a: 41, ef: 31 },
-  { codigo: '107', anio: 2025, semestre: 1, p1: 8, p2: 8, a: 36, ef: 25 },
+  { codigo: '104', anio: 2025, semestre: 2, p1: 7, p2: 6, a: 36, ef: 24 },
+  { codigo: '105', anio: 2025, semestre: 2, p1: 6, p2: 7, a: 33, ef: 22 },
+  { codigo: '106', anio: 2025, semestre: 2, p1: 8, p2: 8, a: 36, ef: 26 },
+  { codigo: '107', anio: 2025, semestre: 2, p1: 7, p2: 7, a: 34, ef: 23 },
 
-  { codigo: '108', anio: 2025, semestre: 2, p1: 7, p2: 7, a: 36, ef: 23 },
-  { codigo: '109', anio: 2025, semestre: 2, p1: 6, p2: 8, a: 33, ef: 21 },
-  { codigo: '110', anio: 2025, semestre: 2, p1: 8, p2: 9, a: 40, ef: 29 },
-  { codigo: '111', anio: 2025, semestre: 2, p1: 9, p2: 8, a: 38, ef: 27 },
+  { codigo: '108', anio: 2026, semestre: 1, p1: 7, p2: 6, a: 35, ef: 24 },
+  { codigo: '109', anio: 2026, semestre: 1, p1: 6, p2: 7, a: 35, ef: 21 },
+  { codigo: '110', anio: 2026, semestre: 1, p1: 8, p2: 7, a: 36, ef: 26 },
+  { codigo: '111', anio: 2026, semestre: 1, p1: 7, p2: 8, a: 34, ef: 24 },
 
-  { codigo: '112', anio: 2026, semestre: 1, p1: 7, p2: 6, a: 35, ef: 22 },
-  { codigo: '113', anio: 2026, semestre: 1, p1: 9, p2: 9, a: 39, ef: 30 },
-  { codigo: '114', anio: 2026, semestre: 1, p1: 6, p2: 7, a: 32, ef: 20 },
-  { codigo: '115', anio: 2026, semestre: 1, p1: 8, p2: 8, a: 38, ef: 26 },
+  { codigo: '112', anio: 2026, semestre: 2, p1: 6, p2: 7, a: 34, ef: 23 },
+  { codigo: '113', anio: 2026, semestre: 2, p1: 8, p2: 7, a: 35, ef: 25 },
+  { codigo: '114', anio: 2026, semestre: 2, p1: 7, p2: 6, a: 33, ef: 22 },
+  { codigo: '115', anio: 2026, semestre: 2, p1: 7, p2: 8, a: 36, ef: 25 },
 ];
 
 export function calcularNota({ p1, p2, a, ef }) {

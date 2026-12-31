@@ -170,16 +170,14 @@ function tarjetaCurso(nota) {
   return `
     <article class="tarjeta tarjeta--${estado}">
       <span class="tarjeta__icono" aria-hidden="true"></span>
-      <div class="tarjeta__titulo">
-        <h2>${nombre}</h2>
-        <p class="tarjeta__estado">
-          <img src="assets/${estado}.svg" alt="" width="16" height="16">
-          ${aprobado ? 'Aprobado' : 'Reprobado'}
-        </p>
-      </div>
+      <h2>${nombre}</h2>
       <dl class="notas">
         ${valores.map(([sigla, valor]) => `<div><dt>${sigla}</dt><dd>${valor}</dd></div>`).join('')}
       </dl>
+      <p class="tarjeta__estado">
+        <img src="assets/${estado}.svg" alt="" width="18" height="18">
+        ${aprobado ? 'Aprobado' : 'Reprobado'}
+      </p>
     </article>`;
 }
 
