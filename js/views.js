@@ -13,7 +13,7 @@ export function vistaInicio() {
   return `
     <section class="inicio">
       <div class="portada portada--inicio">
-        <img src="assets/valle.svg" alt="">
+        <img src="assets/aula.jpg" alt="">
       </div>
       <img class="inicio__logo" src="assets/logo.svg" alt="Logo UVQ" width="160" height="160">
       <h1 class="inicio__titulo">Portal <strong>UVQ</strong></h1>

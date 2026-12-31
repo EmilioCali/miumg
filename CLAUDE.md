@@ -18,7 +18,7 @@ Portal estudiantil móvil de una universidad ficticia. Tarea de frontend: sin ba
 - Estudiante: "NERY RODRIGO", carné `0000-26-12345`.
 - Carrera: Licenciatura en Psicología Industrial/Organizacional, sábado matutina.
 - Aviso visible en todas las pantallas: "Proyecto académico, datos ficticios".
-- No usar nombre, logo, lema, fotografías ni textos de universidades reales, ni datos de personas reales. Excepción: foto del aula en Home, recortada sin logos.
+- No usar nombre, logo, lema, fotografías ni textos de universidades reales, ni datos de personas reales. Excepción: foto del aula en Inicio y Home, recortada sin logos.
 - No incluir botones de acceso de Google ni campos de usuario o contraseña.
 
 ## Paleta (variables CSS, ajustables)
@@ -47,7 +47,7 @@ assets/         logo e íconos SVG, foto del aula
 
 ## Pantallas
 ### Inicio `#/`
-- Fondo azul en degradado, encabezado curvo con ilustración abstracta, logo UVQ y botón "Entrar a la demo".
+- Fondo azul en degradado, encabezado curvo con la foto del aula, logo UVQ y botón "Entrar a la demo".
 
 ### Home `#/home`
 - Encabezado curvo, datos del estudiante y cuadrícula de 3 columnas con íconos circulares.
