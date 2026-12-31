@@ -41,6 +41,12 @@ export function vistaHome() {
         <img src="assets/aula.jpg" alt="">
       </div>
       <span class="avatar" aria-hidden="true">${estudiante.nombre[0]}</span>
+      <a class="accion accion--salir" href="#/" aria-label="Salir" title="Salir">
+        <img src="assets/salir.svg" alt="" width="24" height="24">
+      </a>
+      <button class="accion accion--ajustes" type="button" aria-label="Ajustes" title="Ajustes" data-no-disponible>
+        <img src="assets/ajustes.svg" alt="" width="26" height="26">
+      </button>
       <div class="datos">
         <p>${estudiante.carrera}</p>
         <p>${estudiante.carne}</p>

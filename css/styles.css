@@ -169,6 +169,31 @@ p {
   font-size: 1.5rem;
 }
 
+/* Botones flotantes sobre el borde de la foto */
+.accion {
+  position: absolute;
+  top: 126px;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.3);
+  cursor: pointer;
+}
+
+.accion--salir {
+  left: 16px;
+  background: var(--rojo);
+}
+
+.accion--ajustes {
+  right: 16px;
+  background: var(--amarillo);
+}
+
 .datos {
   padding: 16px;
   color: var(--azul-oscuro);

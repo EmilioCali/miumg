@@ -52,7 +52,8 @@ assets/         logo e íconos SVG, foto del aula
 ### Home `#/home`
 - Encabezado curvo, datos del estudiante y cuadrícula de 3 columnas con íconos circulares.
 - Accesos: Horarios, Pensum, Cursos, Estado de cuenta, Biblioteca y Seguro.
-- Solo funcionan Pensum y Cursos. Los demás muestran "No disponible en la demo".
+- Botones flotantes: Salir, que regresa a Inicio, y Ajustes.
+- Solo funcionan Pensum, Cursos y Salir. Los demás muestran "No disponible en la demo".
 
 ### Pensum `#/pensum`
 - Encabezado curvo naranja con botón de regreso.
