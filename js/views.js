@@ -61,7 +61,7 @@ export function vistaHome() {
     </section>`;
 }
 
-const nombresCiclo = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto'];
+const nombresCiclo = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto', 'Sexto'];
 
 const marca = `
   <p class="marca">

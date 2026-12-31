@@ -30,6 +30,16 @@ export const cursos = [
   { codigo: '113', ciclo: 4, nombre: 'Teorías de la Personalidad', creditos: 4, requisitos: [] },
   { codigo: '114', ciclo: 4, nombre: 'Estadística Aplicada a la Psicología', creditos: 5, requisitos: ['109'] },
   { codigo: '115', ciclo: 4, nombre: 'Psicología Evolutiva del Adulto', creditos: 4, requisitos: ['110'] },
+
+  { codigo: '116', ciclo: 5, nombre: 'Psicometría II', creditos: 5, requisitos: ['112'] },
+  { codigo: '117', ciclo: 5, nombre: 'Psicología del Deporte y la Recreación', creditos: 4, requisitos: [] },
+  { codigo: '118', ciclo: 5, nombre: 'Psicología Social', creditos: 4, requisitos: [] },
+  { codigo: '119', ciclo: 5, nombre: 'Neurofisiología', creditos: 5, requisitos: ['108'] },
+
+  { codigo: '120', ciclo: 6, nombre: 'Psicología Clínica', creditos: 5, requisitos: ['118'] },
+  { codigo: '121', ciclo: 6, nombre: 'Introducción a la Psicología Forense', creditos: 4, requisitos: [] },
+  { codigo: '122', ciclo: 6, nombre: 'Introducción a la Psicología', creditos: 4, requisitos: [] },
+  { codigo: '123', ciclo: 6, nombre: 'Fundamentos de Informática', creditos: 5, requisitos: [] },
 ];
 
 // Máximos: p1 10, p2 10, a 45, ef 35. Z y NF se calculan, no se guardan.
